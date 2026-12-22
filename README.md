@@ -21,6 +21,7 @@ alumnos y docentes de un curso. Funciona en tres pasos:
    que no se apoyan en esas oraciones de docentes (ver el paso 5 de
    [Cómo funciona](#cómo-funciona)). Si no encuentra nada parecido, le indica al alumno que
    consulte en el canal de consultas de la materia.
+   
 Comenzó como una Práctica Profesional Supervisada en la UTN FRBA y lo continué desarrollando
 por mi cuenta después de terminarla (ver [Historia del proyecto](#historia-del-proyecto)).
 Los términos técnicos están explicados en el [Glosario](#glosario).
